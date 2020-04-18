@@ -15,7 +15,7 @@
 ### 1. Download [Code]
 ### 2. Execute Vivado 2019.1
 ### 3. Execute create_project.tcl file in Tcl Console (Located bottom left in Vivado)
-  1. Type: cd [directory where the downloaded file located] / use 1micro_blaze directory
+  1. Type: cd [directory where the downloaded file located] (use 1micro_blaze directory)
   2. Type [source create_project.tcl]
   3. Click: Flow Navigator – IP INTEGRATOR – Open Block Design
   4. Check the result
