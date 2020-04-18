@@ -97,8 +97,8 @@
 6.	Click [Apply], [Close]
 ### 3. Connect Cables: UART, JATAG
 1.	Set ZC706 switches
-a.	SW4: 0-1 (off-on)
-b.	SW11: 0-0-0-0-0 (all down)
+* SW4: 0-1 (off-on)
+* SW11: 0-0-0-0-0 (all down)
 ### 4. Run [screen] to see the result using UART
 1.	Open Ubuntu Terminal
 2.	Type [dmesg | grep ttyUSB0]
@@ -123,8 +123,8 @@ b.	SW11: 0-0-0-0-0 (all down)
 ### 3. Put the SD card to ZC706
 ### 4. Connect Cables: UART
 1.	Set ZC706 switches
-a.	SW4: 0-1 (off-on)
-b.	SW11: 0-0-1-1-0 (off-off-on-on-off)
+* SW4: 0-1 (off-on)
+* SW11: 0-0-1-1-0 (off-off-on-on-off)
 ### 5. Run [screen] to see the result using UART
 1.	Open Ubuntu Terminal
 2.	Type [dmesg | grep ttyUSB0]
