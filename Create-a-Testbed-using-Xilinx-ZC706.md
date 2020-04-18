@@ -156,7 +156,7 @@
 
 # [Useful Info with SDK]
 ### 1. Read data in processing system’s memory from MicroBlaze
-1.	Note: // Need to flush cache to read the most recent value
+1.	Note: Need to flush cache to read the most recent value
 2.	#include <xil_cache.h>
 3.	Processing System Code: Xil_DCacheFlush(); 
 4.	MicroBlaze Code: Xil_DCacheInvalidate();
