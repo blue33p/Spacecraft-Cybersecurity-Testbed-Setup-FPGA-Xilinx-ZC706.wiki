@@ -20,8 +20,8 @@
   - /project/ project.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.vhd
   3. Modify the [create_project.tcl] file
   - Before
-    `-- [file normalize "${origin_dir}/SpacecraftCybersecurityTestbed/testbed_v1/testbed_v1.srcs/sources_1/imports/SpacecraftCybersecurityTestbed/design_1_wrapper.vhd"]\`
-    `-- set file "SpacecraftCybersecurityTestbed/design_1_wrapper.vhd"`
+`-- [file normalize "${origin_dir}/SpacecraftCybersecurityTestbed/testbed_v1/testbed_v1.srcs/sources_1/imports/SpacecraftCybersecurityTestbed/design_1_wrapper.vhd"]\`
+`-- set file "SpacecraftCybersecurityTestbed/design_1_wrapper.vhd"`
   - After
     `-- [file normalize "${origin_dir}/design_1_wrapper.vhd"]\`
     `-- set file "design_1_wrapper.vhd"`
