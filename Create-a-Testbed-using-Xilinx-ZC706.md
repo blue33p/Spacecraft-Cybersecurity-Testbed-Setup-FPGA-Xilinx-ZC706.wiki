@@ -19,38 +19,38 @@
   2. Copy the original project file (Need when execute the Tcl file later)
   - /project/ project.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.vhd
   3. Modify the [create_project.tcl] file
-  - One
+  - One: 
     `-- [file normalize "${origin_dir}/SpacecraftCybersecurityTestbed/testbed_v1/testbed_v1.srcs/sources_1/imports/SpacecraftCybersecurityTestbed/design_1_wrapper.vhd"]\`-> `-- [file normalize "${origin_dir}/design_1_wrapper.vhd"]\`
-  - Two
+  - Two: 
     `-- set file "SpacecraftCybersecurityTestbed/design_1_wrapper.vhd"` -> `-- set file "design_1_wrapper.vhd"`
-4.	Note: Place the [create_project.tcl] and [design_1_wrapper.vhd] in a same directory (Tcl file is sensitive to Path)
-B.	Download [create_project.tcl] and [design_1_wrapper.vhd] file
-C.	Execute Vivado 2019.1
-D.	Execute create_project.tcl file in Tcl Console (Located bottom left in Vivado)
-1.	Type: cd [directory the downloaded file located]
-2.	Type [source create_project.tcl]
-3.	Click: Flow Navigator – IP INTEGRATOR – Open Block Design
-4.	Check the result
-a.	Diagram: ZYNQ, MicroBlaze, Memories, Connectors, etc.
-b.	Address Editor: microblaze_0, processing_system7_0
-E.	Generate Bitstream
-1.	Click: Flow Navigator – PROGRAM AND DEBUG – Generate Bitstream
-a.	Click [yes] if popup window
-b.	Click [OK] with [Launch runs in local host] option in [Launch Runs] window
-2.	Vivado will automatically do [Run Simulation], [Run Synthesis], [Run Implementaion] to generate bitsream and it takes time (3~30 minutes)
-3.	A created Bitstream file is used to program ZC706 in SDK
+  4. Note: Place the [create_project.tcl] and [design_1_wrapper.vhd] in a same directory (Tcl file is sensitive to Path)
+### 2. Download [create_project.tcl] and [design_1_wrapper.vhd] file
+### 3. Execute Vivado 2019.1
+### 4. Execute create_project.tcl file in Tcl Console (Located bottom left in Vivado)
+  1. Type: cd [directory the downloaded file located]
+  2. Type [source create_project.tcl]
+  3. Click: Flow Navigator – IP INTEGRATOR – Open Block Design
+  4. Check the result
+  - Diagram: ZYNQ, MicroBlaze, Memories, Connectors, etc.
+  - Address Editor: microblaze_0, processing_system7_0
+### 5. Generate Bitstream
+  1. Click: Flow Navigator – PROGRAM AND DEBUG – Generate Bitstream
+  2. Click [yes] if popup window
+  3. Click [OK] with [Launch runs in local host] option in [Launch Runs] window
+  - Vivado will automatically do [Run Simulation], [Run Synthesis], [Run Implementaion] to generate bitsream and it takes time (3~30 minutes)
+  - A created Bitstream file is used to program ZC706 in SDK
 
 # [Export HW design to SDK]
-A.	Click: File – Export – Export Hardware … in Vivado
-1.	Check [Include Bitstream] option
-2.	Click [OK]
+  1. Click: File – Export – Export Hardware … in Vivado
+  2. Check [Include Bitstream] option
+  3. Click [OK]
 
 # [Design SW]
-A.	Execute SDK
+### 1. Execute SDK
 1.	Click: File - Launch SDK in Vivado
 a.	Click [OK]
 b.	SDK will open with HW design including the bitstream
-B.	Import source files
+### 2. Import source files
 1.	Download source files
 2.	Create [ProcessingSystem]
 a.	Click: File – New – Application Project
@@ -78,11 +78,11 @@ j.	Click [Finish]
 a.	ProcessingSystem: Project Explorer – ProcessingSystem – src – helloworld.c
 b.	MicroBlaze: Project Explorer – MicroBlaze – src – helloworld.c
 c.	Note: The SDK follows C language here. You may need more things like [import files] if you want more functions
-C.	You can modify the source codes if you want to do something different
+### 3. You can modify the source codes if you want to do something different
 
 # [Program/Run FPGA (ZC706)]
-A.	Execute SDK if it’s not open
-B.	Set Configurations
+### 1. Execute SDK if it’s not open
+### 2. Set Configurations
 1.	Click: Run – Run Configurations
 2.	Right Click [Xilinx C/C++ application (System Debugger)]
 3.	Click [New]
@@ -95,11 +95,11 @@ a.	Check [Stop at ‘main’]
 b.	Check Processor: [microblaze_0], [ps7_coretexa9_0]
 c.	Check [Reset processor]
 6.	Click [Apply], [Close]
-C.	Connect Cables: UART, JATAG
+### 3. Connect Cables: UART, JATAG
 1.	Set ZC706 switches
 a.	SW4: 0-1 (off-on)
 b.	SW11: 0-0-0-0-0 (all down)
-D.	Run [screen] to see the result using UART
+### 4. Run [screen] to see the result using UART
 1.	Open Ubuntu Terminal
 2.	Type [dmesg | grep ttyUSB0]
 a.	Result: [ 1258.264841] usb 1-2: cp210x converter now attached to ttyUSB0
@@ -107,7 +107,7 @@ b.	If ttyUSB0 is disconnected, check the cable connection, turn on the ZC706, or
 3.	Type [screen /dev/ttyUSB0 115200]
 a.	Result: Terminal screen changes
 b.	If show up [screen is terminating], reboot the PC or google it and try again
-E.	Run Project
+### 5. Run Project
 1.	Execute SDK if it’s not open
 2.	Click: Run – Run Configurations
 3.	Click [System Debugger …] under [Xilinx C/C++ application (System Debugger)]
@@ -118,14 +118,14 @@ a.	It takes time to complete launching
 b.	You can see standard output/error in the Terminal using ‘screen’ when it’s running
 
 # [Run Peta-Linux on ZC706]
-A.	Turn off ZC706
-B.	Download Peta-Linux to a SD cared
-C.	Put the SD card to ZC706
-D.	Connect Cables: UART
+### 1. Turn off ZC706
+### 2. Download Peta-Linux to a SD cared
+### 3. Put the SD card to ZC706
+### 4. Connect Cables: UART
 1.	Set ZC706 switches
 a.	SW4: 0-1 (off-on)
 b.	SW11: 0-0-1-1-0 (off-off-on-on-off)
-E.	Run [screen] to see the result using UART
+### 5. Run [screen] to see the result using UART
 1.	Open Ubuntu Terminal
 2.	Type [dmesg | grep ttyUSB0]
 a.	Result: [ 1258.264841] usb 1-2: cp210x converter now attached to ttyUSB0
@@ -133,20 +133,20 @@ b.	If ttyUSB0 is disconnected, check the cable connection, turn on the ZC706, or
 3.	Type [screen /dev/ttyUSB0 115200]
 a.	Result: Terminal screen changes
 b.	If show up [screen is terminating], reboot the PC or google it and try again
-F.	Turn on ZC706
+### 6. Turn on ZC706
 1.	Result: Peta-Linux is booting
 a.	You can see booting process in the Terminal using ‘screen’
 2.	ID/PW: root/root
 
 # [Run Peta-Linux and applications together]
-A.	Note
+### 1. Note
 1.	Peta-Linux: Run by the Processing System
 2.	Application: Run by the MicroBlaze
 3.	It is recommended to run one process for one processing unit
 a.	Ex: ProcessingSystem-PetaLinux, MicroBlaze0-application0, MicroBlaze1-application1, MicroBlaze2-application2 …
 4.	It is possible to create multiple MicroBlaze in HW design, but complicated
-B.	Run Peta-Linux
-C.	Run applications
+### 2. Run Peta-Linux
+### 3. Run applications
 1.	Execute Vivado SDK
 2.	Set Configurations (Important)
 a.	[Target Setup] Tab: Check only [Program FPGA]
@@ -155,7 +155,7 @@ b.	[Application] Tab: Check only [Stop at ‘main’] and [microblaze_0, 1, 2 �
 4.	Result: Peta-Linux and applications run together
 
 # [Useful Info with SDK]
-A.	Read data in processing system’s memory from MicroBlaze
+### 1. Read data in processing system’s memory from MicroBlaze
 1.	Note: // Need to flush cache to read the most recent value
 2.	#include <xil_cache.h>
 3.	Processing System Code: Xil_DCacheFlush(); 
