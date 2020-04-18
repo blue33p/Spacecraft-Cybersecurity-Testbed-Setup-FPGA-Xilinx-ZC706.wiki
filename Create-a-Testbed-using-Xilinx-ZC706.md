@@ -1,21 +1,21 @@
-I.	General Info
-A.	FPGA HW: Xilinx Zynq-7000 SoC ZC706 Evaluation Kit
-B.	OS: Ubuntu 18.04.4 LTS (Bionic Beaver)
-C.	SW Package: Xilinx Vivado 2019.1
-D.	SDK: Vivado SDK
-E.	Main Reference: UG1165 - Zynq-7000 SoC: Embedded Design Tutorial (v2019.1)
+[General Info]
+1. FPGA HW: Xilinx Zynq-7000 SoC ZC706 Evaluation Kit
+2. OS: Ubuntu 18.04.4 LTS (Bionic Beaver)
+3. SW Package: Xilinx Vivado 2019.1
+4. SDK: Vivado SDK
+5. Main Reference: UG1165 - Zynq-7000 SoC: Embedded Design Tutorial (v2019.1)
 
-II.	Installation
-A.	Install OS (Can use VirtualBox): Required 100~200 GBytes
-B.	Install SW on the OS (Download it from Xilinx Webpage)
-C.	Add a License (A serial key is included in the product box)
-D.	Reference: UG973 - Vivado Design Suite User Guide: Release Notes, Installation, and Licensing (v2019.2)
+[Installation]
+1. Install OS (Can use VirtualBox): Required 100~200 GBytes
+2. Install SW on the OS (Download it from Xilinx Webpage)
+3. Add a License (A serial key is included in the product box)
+4. Reference: UG973 - Vivado Design Suite User Guide: Release Notes, Installation, and Licensing (v2019.2)
 
-III.	Design HW
-A.	Note: Extract Tcl script from an existing Vivado project
-1.	Type [write_project_tcl create_project.tcl] in Tcl Console (Located bottom left in Vivado)
-a.	File name (create_project.tcl) is variable
-b.	Ex: write_project_tcl /home/myusername/project/filename.tcl
+[Design HW]
+1. Note: Extract Tcl script from an existing Vivado project
+  a. Type [write_project_tcl create_project.tcl] in Tcl Console (Located bottom left in Vivado)
+  b. File name (create_project.tcl) is variable
+  c. Ex: write_project_tcl /home/myusername/project/filename.tcl
 2.	Copy the original project file (Need when execute the Tcl file later)
 a.	/project/ project.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.vhd
 3.	Modify the [create_project.tcl] file
