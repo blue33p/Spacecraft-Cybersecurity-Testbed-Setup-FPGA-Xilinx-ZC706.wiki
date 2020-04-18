@@ -12,28 +12,16 @@
 4. Reference: [UG973 - Vivado Design Suite User Guide: Release Notes, Installation, and Licensing](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_2/ug973-vivado-release-notes-install-license.pdf) (v2019.2)
 
 # [Design HW]
-### 1. Note: Extract Tcl script from an existing Vivado project
-  1. Type [write_project_tcl create_project.tcl] in Tcl Console (Located bottom left in Vivado)
-  - File name (create_project.tcl) is variable
-  - Ex: write_project_tcl /home/myusername/project/filename.tcl
-  2. Copy the original project file (Need when execute the Tcl file later)
-  - /project/ project.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.vhd
-  3. Modify the [create_project.tcl] file
-  - One: 
-    `-- [file normalize "${origin_dir}/SpacecraftCybersecurityTestbed/testbed_v1/testbed_v1.srcs/sources_1/imports/SpacecraftCybersecurityTestbed/design_1_wrapper.vhd"]\`-> `-- [file normalize "${origin_dir}/design_1_wrapper.vhd"]\`
-  - Two: 
-    `-- set file "SpacecraftCybersecurityTestbed/design_1_wrapper.vhd"` -> `-- set file "design_1_wrapper.vhd"`
-  4. Note: Place the [create_project.tcl] and [design_1_wrapper.vhd] in a same directory (Tcl file is sensitive to Path)
-### 2. Download [create_project.tcl] and [design_1_wrapper.vhd] file
-### 3. Execute Vivado 2019.1
-### 4. Execute create_project.tcl file in Tcl Console (Located bottom left in Vivado)
-  1. Type: cd [directory the downloaded file located]
+### 1. Download [Code]
+### 2. Execute Vivado 2019.1
+### 3. Execute create_project.tcl file in Tcl Console (Located bottom left in Vivado)
+  1. Type: cd [directory where the downloaded file located] / use 1micro_blaze directory
   2. Type [source create_project.tcl]
   3. Click: Flow Navigator – IP INTEGRATOR – Open Block Design
   4. Check the result
   - Diagram: ZYNQ, MicroBlaze, Memories, Connectors, etc.
   - Address Editor: microblaze_0, processing_system7_0
-### 5. Generate Bitstream
+### 4. Generate Bitstream
   1. Click: Flow Navigator – PROGRAM AND DEBUG – Generate Bitstream
   2. Click [yes] if popup window
   3. Click [OK] with [Launch runs in local host] option in [Launch Runs] window
@@ -161,3 +149,16 @@
 3.	Processing System Code: Xil_DCacheFlush(); 
 4.	MicroBlaze Code: Xil_DCacheInvalidate();
 
+# [Export project HW design to Tcl file]
+### 1. Note: Extract Tcl script from an existing Vivado project
+  1. Type [write_project_tcl create_project.tcl] in Tcl Console (Located bottom left in Vivado)
+  - File name (create_project.tcl) is variable
+  - Ex: write_project_tcl /home/myusername/project/filename.tcl
+  2. Copy the original project file (Need when execute the Tcl file later)
+  - /project/ project.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.vhd
+  3. Modify the [create_project.tcl] file
+  - One: 
+    `-- [file normalize "${origin_dir}/SpacecraftCybersecurityTestbed/testbed_v1/testbed_v1.srcs/sources_1/imports/SpacecraftCybersecurityTestbed/design_1_wrapper.vhd"]\`-> `-- [file normalize "${origin_dir}/design_1_wrapper.vhd"]\`
+  - Two: 
+    `-- set file "SpacecraftCybersecurityTestbed/design_1_wrapper.vhd"` -> `-- set file "design_1_wrapper.vhd"`
+  4. Note: Place the [create_project.tcl] and [design_1_wrapper.vhd] in a same directory (Tcl file is sensitive to Path)
