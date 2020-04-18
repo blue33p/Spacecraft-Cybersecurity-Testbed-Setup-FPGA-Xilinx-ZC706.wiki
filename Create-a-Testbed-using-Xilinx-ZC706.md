@@ -1,17 +1,17 @@
-[General Info]
-1. FPGA HW: Xilinx Zynq-7000 SoC ZC706 Evaluation Kit
-2. OS: Ubuntu 18.04.4 LTS (Bionic Beaver)
-3. SW Package: Xilinx Vivado 2019.1
-4. SDK: Vivado SDK
-5. Main Reference: UG1165 - Zynq-7000 SoC: Embedded Design Tutorial (v2019.1)
+# [General Info]
+## 1. FPGA HW: Xilinx Zynq-7000 SoC ZC706 Evaluation Kit
+## 2. OS: Ubuntu 18.04.4 LTS (Bionic Beaver)
+## 3. SW Package: Xilinx Vivado 2019.1
+## 4. SDK: Vivado SDK
+## 5. Main Reference: UG1165 - Zynq-7000 SoC: Embedded Design Tutorial (v2019.1)
 
-[Installation]
+# [Installation]
 1. Install OS (Can use VirtualBox): Required 100~200 GBytes
 2. Install SW on the OS (Download it from Xilinx Webpage)
 3. Add a License (A serial key is included in the product box)
 4. Reference: UG973 - Vivado Design Suite User Guide: Release Notes, Installation, and Licensing (v2019.2)
 
-[Design HW]
+# [Design HW]
 1. Note: Extract Tcl script from an existing Vivado project
   - Type [write_project_tcl create_project.tcl] in Tcl Console (Located bottom left in Vivado)
   - File name (create_project.tcl) is variable
@@ -42,12 +42,12 @@ b.	Click [OK] with [Launch runs in local host] option in [Launch Runs] window
 2.	Vivado will automatically do [Run Simulation], [Run Synthesis], [Run Implementaion] to generate bitsream and it takes time (3~30 minutes)
 3.	A created Bitstream file is used to program ZC706 in SDK
 
-IV.	Export HW design to SDK
+# [Export HW design to SDK]
 A.	Click: File – Export – Export Hardware … in Vivado
 1.	Check [Include Bitstream] option
 2.	Click [OK]
 
-V.	Design SW
+# [Design SW]
 A.	Execute SDK
 1.	Click: File - Launch SDK in Vivado
 a.	Click [OK]
@@ -82,7 +82,7 @@ b.	MicroBlaze: Project Explorer – MicroBlaze – src – helloworld.c
 c.	Note: The SDK follows C language here. You may need more things like [import files] if you want more functions
 C.	You can modify the source codes if you want to do something different
 
-VI.	Program/Run FPGA (ZC706)
+# [Program/Run FPGA (ZC706)]
 A.	Execute SDK if it’s not open
 B.	Set Configurations
 1.	Click: Run – Run Configurations
@@ -119,7 +119,7 @@ a.	If changed, Set them to the original
 a.	It takes time to complete launching
 b.	You can see standard output/error in the Terminal using ‘screen’ when it’s running
 
-VII.	Run Peta-Linux on ZC706
+# [Run Peta-Linux on ZC706]
 A.	Turn off ZC706
 B.	Download Peta-Linux to a SD cared
 C.	Put the SD card to ZC706
@@ -140,7 +140,7 @@ F.	Turn on ZC706
 a.	You can see booting process in the Terminal using ‘screen’
 2.	ID/PW: root/root
 
-VIII.	Run Peta-Linux and applications together
+# [Run Peta-Linux and applications together]
 A.	Note
 1.	Peta-Linux: Run by the Processing System
 2.	Application: Run by the MicroBlaze
@@ -156,7 +156,7 @@ b.	[Application] Tab: Check only [Stop at ‘main’] and [microblaze_0, 1, 2 �
 3.	Click [Run]
 4.	Result: Peta-Linux and applications run together
 
-IX.	Useful Info with SDK
+# [Useful Info with SDK]
 A.	Read data in processing system’s memory from MicroBlaze
 1.	Note: // Need to flush cache to read the most recent value
 2.	#include <xil_cache.h>
