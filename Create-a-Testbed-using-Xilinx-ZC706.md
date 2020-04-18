@@ -3,13 +3,13 @@
 2. OS: Ubuntu 18.04.4 LTS (Bionic Beaver)
 3. SW Package: Xilinx Vivado 2019.1
 4. SDK: Vivado SDK
-5. Main Reference: UG1165 - Zynq-7000 SoC: Embedded Design Tutorial (v2019.1)
+5. Main Reference: [UG1165 - Zynq-7000 SoC: Embedded Design Tutorial](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_2/ug1165-zynq-embedded-design-tutorial.pdf) (v2019.1)
 
 # [Installation]
 1. Install OS (Can use VirtualBox): Required 100~200 GBytes
 2. Install SW on the OS (Download it from Xilinx Webpage)
 3. Add a License (A serial key is included in the product box)
-4. Reference: UG973 - Vivado Design Suite User Guide: Release Notes, Installation, and Licensing (v2019.2)
+4. Reference: [UG973 - Vivado Design Suite User Guide: Release Notes, Installation, and Licensing](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2019_2/ug973-vivado-release-notes-install-license.pdf) (v2019.2)
 
 # [Design HW]
 ### 1. Note: Extract Tcl script from an existing Vivado project
