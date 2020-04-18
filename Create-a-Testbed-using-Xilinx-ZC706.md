@@ -1,9 +1,9 @@
 # [General Info]
-## 1. FPGA HW: Xilinx Zynq-7000 SoC ZC706 Evaluation Kit
-## 2. OS: Ubuntu 18.04.4 LTS (Bionic Beaver)
-## 3. SW Package: Xilinx Vivado 2019.1
-## 4. SDK: Vivado SDK
-## 5. Main Reference: UG1165 - Zynq-7000 SoC: Embedded Design Tutorial (v2019.1)
+1. FPGA HW: Xilinx Zynq-7000 SoC ZC706 Evaluation Kit
+2. OS: Ubuntu 18.04.4 LTS (Bionic Beaver)
+3. SW Package: Xilinx Vivado 2019.1
+4. SDK: Vivado SDK
+5. Main Reference: UG1165 - Zynq-7000 SoC: Embedded Design Tutorial (v2019.1)
 
 # [Installation]
 1. Install OS (Can use VirtualBox): Required 100~200 GBytes
