@@ -12,7 +12,7 @@
 4. Reference: UG973 - Vivado Design Suite User Guide: Release Notes, Installation, and Licensing (v2019.2)
 
 # [Design HW]
-1. Note: Extract Tcl script from an existing Vivado project
+### 1. Note: Extract Tcl script from an existing Vivado project
   - Type [write_project_tcl create_project.tcl] in Tcl Console (Located bottom left in Vivado)
   - File name (create_project.tcl) is variable
   - Ex: write_project_tcl /home/myusername/project/filename.tcl
