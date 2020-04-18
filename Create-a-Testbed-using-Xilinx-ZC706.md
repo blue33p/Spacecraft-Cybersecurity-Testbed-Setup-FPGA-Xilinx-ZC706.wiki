@@ -13,8 +13,8 @@
 
 [Design HW]
 1. Note: Extract Tcl script from an existing Vivado project
-  a. Type [write_project_tcl create_project.tcl] in Tcl Console (Located bottom left in Vivado)
-  b. File name (create_project.tcl) is variable
+  - Type [write_project_tcl create_project.tcl] in Tcl Console (Located bottom left in Vivado)
+  - File name (create_project.tcl) is variable
   c. Ex: write_project_tcl /home/myusername/project/filename.tcl
 2.	Copy the original project file (Need when execute the Tcl file later)
 a.	/project/ project.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.vhd
