@@ -47,37 +47,37 @@
 
 # [Design SW]
 ### 1. Execute SDK
-1.	Click: File - Launch SDK in Vivado
-a.	Click [OK]
-b.	SDK will open with HW design including the bitstream
+1. Click: File - Launch SDK in Vivado
+2. Click [OK]
+3. SDK will open with HW design including the bitstream
 ### 2. Import source files
-1.	Download source files
-2.	Create [ProcessingSystem]
-a.	Click: File – New – Application Project
-b.	Project Name: ProcessingSystem
-c.	OS Platform: standalone
-d.	Hardware Platform: design_1_wrapper_hw_platform_0
-e.	Processor: ps7_coretexa9_0
-f.	Language: C
-g.	Board Support Package: Create New
-h.	Click [Next]
-i.	Select [Hello World]
-j.	Click [Finish]
-3.	Create [MicroBlaze]
-a.	Click: File – New – Application Project
-b.	Project Name: Micro Blaze (User choice)
-c.	OS Platform: standalone
-d.	Hardware Platform: design_1_wrapper_hw_platform_0
-e.	Processor: microblaze_0
-f.	Language: C
-g.	Board Support Package: Create New
-h.	Click [Next]
-i.	Select [Hello World]
-j.	Click [Finish]
-4.	Copy the downloaded source codes
-a.	ProcessingSystem: Project Explorer – ProcessingSystem – src – helloworld.c
-b.	MicroBlaze: Project Explorer – MicroBlaze – src – helloworld.c
-c.	Note: The SDK follows C language here. You may need more things like [import files] if you want more functions
+1. Download source files
+2. Create [ProcessingSystem]
+* Click: File – New – Application Project
+* Project Name: ProcessingSystem
+* OS Platform: standalone
+* Hardware Platform: design_1_wrapper_hw_platform_0
+* Processor: ps7_coretexa9_0
+* Language: C
+* Board Support Package: Create New
+* Click [Next]
+* Select [Hello World]
+* Click [Finish]
+3. Create [MicroBlaze]
+* Click: File – New – Application Project
+* Project Name: Micro Blaze (User choice)
+* OS Platform: standalone
+* Hardware Platform: design_1_wrapper_hw_platform_0
+* Processor: microblaze_0
+* Language: C
+* Board Support Package: Create New
+* Click [Next]
+* Select [Hello World]
+* Click [Finish]
+4. Copy the downloaded source codes
+* ProcessingSystem: Project Explorer – ProcessingSystem – src – helloworld.c
+* MicroBlaze: Project Explorer – MicroBlaze – src – helloworld.c
+* Note: The SDK follows C language here. You may need more things like [import files] if you want more functions
 ### 3. You can modify the source codes if you want to do something different
 
 # [Program/Run FPGA (ZC706)]
@@ -87,13 +87,13 @@ c.	Note: The SDK follows C language here. You may need more things like [import 
 2.	Right Click [Xilinx C/C++ application (System Debugger)]
 3.	Click [New]
 4.	[Target Setup] Tab
-a.	Debug Type: Standalone Application Debug
-b.	Connection: Local
-c.	Check Options: [Program FPGA], [Run ps7_init], [Run ps7_post_config]
+* Debug Type: Standalone Application Debug
+* Connection: Local
+* Check Options: [Program FPGA], [Run ps7_init], [Run ps7_post_config]
 5.	[Application] Tab
-a.	Check [Stop at ‘main’]
-b.	Check Processor: [microblaze_0], [ps7_coretexa9_0]
-c.	Check [Reset processor]
+* Check [Stop at ‘main’]
+* Check Processor: [microblaze_0], [ps7_coretexa9_0]
+* Check [Reset processor]
 6.	Click [Apply], [Close]
 ### 3. Connect Cables: UART, JATAG
 1.	Set ZC706 switches
@@ -102,20 +102,20 @@ b.	SW11: 0-0-0-0-0 (all down)
 ### 4. Run [screen] to see the result using UART
 1.	Open Ubuntu Terminal
 2.	Type [dmesg | grep ttyUSB0]
-a.	Result: [ 1258.264841] usb 1-2: cp210x converter now attached to ttyUSB0
-b.	If ttyUSB0 is disconnected, check the cable connection, turn on the ZC706, or reboot the PC, and type the command again
+* Result: [ 1258.264841] usb 1-2: cp210x converter now attached to ttyUSB0
+* If ttyUSB0 is disconnected, check the cable connection, turn on the ZC706, or reboot the PC, and type the command again
 3.	Type [screen /dev/ttyUSB0 115200]
-a.	Result: Terminal screen changes
-b.	If show up [screen is terminating], reboot the PC or google it and try again
+* Result: Terminal screen changes
+* If show up [screen is terminating], reboot the PC or google it and try again
 ### 5. Run Project
 1.	Execute SDK if it’s not open
 2.	Click: Run – Run Configurations
 3.	Click [System Debugger …] under [Xilinx C/C++ application (System Debugger)]
 4.	Check if the Configurations not changed
-a.	If changed, Set them to the original
+* If changed, Set them to the original
 5.	Click [Run]
-a.	It takes time to complete launching
-b.	You can see standard output/error in the Terminal using ‘screen’ when it’s running
+* It takes time to complete launching
+* You can see standard output/error in the Terminal using ‘screen’ when it’s running
 
 # [Run Peta-Linux on ZC706]
 ### 1. Turn off ZC706
@@ -128,14 +128,14 @@ b.	SW11: 0-0-1-1-0 (off-off-on-on-off)
 ### 5. Run [screen] to see the result using UART
 1.	Open Ubuntu Terminal
 2.	Type [dmesg | grep ttyUSB0]
-a.	Result: [ 1258.264841] usb 1-2: cp210x converter now attached to ttyUSB0
-b.	If ttyUSB0 is disconnected, check the cable connection, turn on the ZC706, or reboot the PC, and type the command again
+* Result: [ 1258.264841] usb 1-2: cp210x converter now attached to ttyUSB0
+* If ttyUSB0 is disconnected, check the cable connection, turn on the ZC706, or reboot the PC, and type the command again
 3.	Type [screen /dev/ttyUSB0 115200]
-a.	Result: Terminal screen changes
-b.	If show up [screen is terminating], reboot the PC or google it and try again
+* Result: Terminal screen changes
+* If show up [screen is terminating], reboot the PC or google it and try again
 ### 6. Turn on ZC706
 1.	Result: Peta-Linux is booting
-a.	You can see booting process in the Terminal using ‘screen’
+* You can see booting process in the Terminal using ‘screen’
 2.	ID/PW: root/root
 
 # [Run Peta-Linux and applications together]
@@ -143,14 +143,14 @@ a.	You can see booting process in the Terminal using ‘screen’
 1.	Peta-Linux: Run by the Processing System
 2.	Application: Run by the MicroBlaze
 3.	It is recommended to run one process for one processing unit
-a.	Ex: ProcessingSystem-PetaLinux, MicroBlaze0-application0, MicroBlaze1-application1, MicroBlaze2-application2 …
+* Ex: ProcessingSystem-PetaLinux, MicroBlaze0-application0, MicroBlaze1-application1, MicroBlaze2-application2 …
 4.	It is possible to create multiple MicroBlaze in HW design, but complicated
 ### 2. Run Peta-Linux
 ### 3. Run applications
 1.	Execute Vivado SDK
 2.	Set Configurations (Important)
-a.	[Target Setup] Tab: Check only [Program FPGA]
-b.	[Application] Tab: Check only [Stop at ‘main’] and [microblaze_0, 1, 2 …] / Never touch any other things like processing system
+* [Target Setup] Tab: Check only [Program FPGA]
+* [Application] Tab: Check only [Stop at ‘main’] and [microblaze_0, 1, 2 …] / Never touch any other things like processing system
 3.	Click [Run]
 4.	Result: Peta-Linux and applications run together
 
