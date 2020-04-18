@@ -19,12 +19,10 @@
   2. Copy the original project file (Need when execute the Tcl file later)
   - /project/ project.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.vhd
   3. Modify the [create_project.tcl] file
-  - Before
-`-- [file normalize "${origin_dir}/SpacecraftCybersecurityTestbed/testbed_v1/testbed_v1.srcs/sources_1/imports/SpacecraftCybersecurityTestbed/design_1_wrapper.vhd"]\`
-`-- set file "SpacecraftCybersecurityTestbed/design_1_wrapper.vhd"`
-  - After
-    `-- [file normalize "${origin_dir}/design_1_wrapper.vhd"]\`
-    `-- set file "design_1_wrapper.vhd"`
+  - One
+    `-- [file normalize "${origin_dir}/SpacecraftCybersecurityTestbed/testbed_v1/testbed_v1.srcs/sources_1/imports/SpacecraftCybersecurityTestbed/design_1_wrapper.vhd"]\`-> `-- [file normalize "${origin_dir}/design_1_wrapper.vhd"]\`
+  - Two
+    `-- set file "SpacecraftCybersecurityTestbed/design_1_wrapper.vhd"` -> `-- set file "design_1_wrapper.vhd"`
 4.	Note: Place the [create_project.tcl] and [design_1_wrapper.vhd] in a same directory (Tcl file is sensitive to Path)
 B.	Download [create_project.tcl] and [design_1_wrapper.vhd] file
 C.	Execute Vivado 2019.1
