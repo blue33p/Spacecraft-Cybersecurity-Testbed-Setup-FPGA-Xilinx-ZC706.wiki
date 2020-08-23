@@ -1,3 +1,6 @@
+# [Parent Project]
+https://github.com/scadder-cu-boulder/spacecraft_cyberSec
+
 # [General Info]
 1. FPGA HW: Xilinx Zynq-7000 SoC ZC706 Evaluation Kit
 2. OS: Ubuntu 18.04.4 LTS (Bionic Beaver)
